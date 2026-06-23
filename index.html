@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>WNT8 Research - ENVB</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+        <!-- 1. POZADINSKI OVERLAY ZA ZATVARANJE MENIJA -->
+        <div id="sidebar-overlay" class="sidebar-overlay" onclick="toggleSidebar()"></div>
+
+        <!-- 2. GORNJI NAVIGACIONI BANNER -->
+        <header class="header1">
+            <h1 class="h1"> WNT8 </h1>
+            
+            <button id="menu-btn" class="button1" onclick="toggleSidebar()">
+                <!-- CSS burger ikonica se iscrtava automatski -->
+            </button>
+
+            <hr class="hr1">
+        </header>
+
+        <!-- 3. STRANI GLASMORPHISM MENI -->
+        <aside id="sidebar" class="sidebar">
+            <nav class="sidebar-nav">
+                <a href="index.html" class="sidebar-link">Main Page</a>
+                <a href="aboutme.html" class="sidebar-link">About me</a>
+                <a href="contact.html" class="sidebar-link">Contact</a>
+                
+                <div class="dropdown">
+                    <a href="#" class="sidebar-link dropdown-trigger">My work</a>
+                    <div class="dropdown-content">
+                        <a href="#">GDF8 & GDF11</a>
+                        <a href="#">Panthera Uncia</a>
+                        <a href="#">High Altitude Adaptation</a>
+                    </div>
+                </div>
+            </nav> <!-- NAV MORA DA SE ZATVORI OVDE -->
+
+            <!-- POTPIS MORA BITI OVDE, POTPUNO ODVOJEN NA DNU -->
+            <div class="sidebar-footer">𝓝𝓮𝓶𝓪𝓷𝓳𝓪 𝓖𝓻𝓮𝓫𝓲𝓬</div>
+        </aside>
+
+
+        <!-- 4. CENTRALNA STAKLENA KARTICA ZA RAD -->
+        <main class="content-box">
+            
+            <!-- Naslov sa stilom koji ga centrirano drži u sredini -->
+            <h2 style="text-align: center; width: 100%; margin-bottom: 20px;">Analysis and comparation of the WNT8a and WNT8b between the american aligator and chicken</h2>
+            <p style="text-align: center; width: 100%; margin-bottom: 30px; color:lightgreen; text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5); font-weight: bold; font-family: sans-serif;">Status: Finished</p>
+            
+            <!-- Glavni tekstovi koji drže kockasto Word poravnanje -->
+            <p class="word-style">
+                I chose this gene because of its role in stopping tail growth in chicken, AKA forming the pygostyle. Meaning that if we can find a way to stop both genes from acting in that specific region we could theoretically let a chicken grow out its tail. The WNT8a and WNT8b are very similar genes that have root in one gene that was called the WNT8, which had the same job as them. WNT8a is the main gene who controls the growth of the tail, while the WNT8b is the backup gene which in case that the WNT8a gene doesn't work takes his role in preventing tail growth.
+            </p>
+            
+            <!-- KONTENJER KOJI DRŽI SLIKE JEDNU PORED DRUGE -->
+            <div class="image-row">
+                <div class="image-wrapper">
+                    <img src="chicken.png" alt="Chicken WNT8 Analysis">
+                </div>
+                <div class="image-wrapper">
+                    <img src="aligator.png" alt="Aligator WNT8 Analysis">
+                </div>
+            </div>
+
+            <p class="word-style">
+                This analysis has found similarities between the genes of the Chicken (gallus gallus) and American Aligator (Aligator mississippiensis). Both genes have 5 ranges of similarities, out of which the average intentity of the WNT8a gene is 87% while the same for WNT8b is 83%. This means that it is possible for these genes to be stopped and for the chicken to devlop a tail. As the CRISP gene editing technologies continue to advance I believe that it could be possible. You can download the full analysis to see the results for yourself.
+            </p>
+            
+            <!-- MODERNO STAKLENO DUGME ZA PREUZIMANJE RADA -->
+            <a href="Comparative Bioinformatic Analysis of WNT8A and WNT8B.pdf" download class="download-btn">
+                <span class="download-icon"></span> Download Full Analysis (PDF)
+            </a>
+        </main>
+
+        <!-- 5. INTERAKTIVNI INTERFEJS KONTROLER -->
+        <script>
+        function toggleSidebar() {
+            var sidebar = document.getElementById("sidebar");
+            var overlay = document.getElementById("sidebar-overlay");
+            
+            sidebar.classList.toggle("open");
+            overlay.classList.toggle("active");
+        }
+        </script>
+
+    </body>
+</html>
